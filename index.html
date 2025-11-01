@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+    <nav>
+        <ul class="sidebar">
+  
+          <li class="close-container" onclick="toggleSidebar()">
+            <svg
+              class="X"
+              xmlns="http://www.w3.org/2000/svg"
+              height="24px"
+              viewBox="0 -960 960 960"
+              width="24px"
+              fill="#000000"
+            >
+              <path
+                d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"
+              />
+            </svg>
+          </li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <ul>
+          
+        
+           <input type="text" placeholder="find Your City Here!" class="search">
+           <button class="s-btn" onclick="start()"> Search</button>
+          <li class="nav-icon" onclick="toggleSidebar()">
+            <a href="javascript:void(0)"><a href="#home" class="profile" ></a><a>
+          </li>
+        </ul>
+      </nav>
+    <div class="main-temp">
+      <h1 id="cityname">Karachi</h1>
+      <h2 id="date">October 1, 2023</h2>
+      <img src="./assets/Night.png" alt="">
+      <h1 id="showTemp">30</h1>
+      <h3 id="feellike">Rain</h3>
+    </div>
+    <div class="sub-temp">
+      <div class="sub-temp-item">
+        <img src="./assets/Night.png" alt="">
+        <p>30°</p>
+        <h3>Mon</h3>
+      </div>
+      <div class="sub-temp-item">
+        <img src="./assets/Night.png" alt="">
+        <p>32°</p>
+        <h3>Tue</h3>
+      </div>
+      <div class="sub-temp-item">
+        <img src="./assets/Night.png" alt="">
+        <p>28°</p>
+        <h3>Wed</h3>
+      </div>
+      <div class="sub-temp-item">
+        <img src="./assets/Night.png" alt="">
+
+        <p>29°</p>
+        <h3>Thu</h3>
+      </div>
+      <div class="sub-temp-item">
+        <img src="./assets/Night.png" alt="">
+
+        <p>31°</p>
+        <h3>Fri</h3>
+      </div>
+    </div>
+    <div class="weather-container">
+      <div class="box" >Humidity<br><strong id="Humidity">60%</strong></div>
+      <div class="box" >Wind Speed<br><strong id="WindSpeed">15 km/h</strong></div>
+      <div class="box" >Pressure<br><strong id="Pressure">1012 hPa</strong></div>
+      <div class="box" >Visibility<br><strong id="Visibility">10 km</strong></div>
+    </div>
+    
+   </div> 
+
+   
+   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+</html>
